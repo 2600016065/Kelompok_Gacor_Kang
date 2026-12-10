@@ -19,15 +19,15 @@
 
 ## 2. Deskripsi Masalah Utama
 
-- **Masalah utama**: Bug sistem aplikasi dan sering kehabisan stock barang.
+- **Masalah utama**: belum ada pencatatan stok harian.
 - **Pihak yang terdampak**: Staff laundry dan pelanggan.
-- **Frekuensi / keparahan**: bug sistem  dan kehabisan stock 1-2 kali dalam seminggu
+- **Frekuensi / keparahan**: dan kehabisan stock 1-2 kali dalam seminggu
 
 ## 3. Batasan Sistem (Scope)
 
-- **Diselesaikan dalam proyek ini**: Pembuatan serta perbaikan sistem aplikasi.
+- **Diselesaikan dalam proyek ini**: Perancangan prototype dan penambahan fitur pencatatan.
 - **Tidak diselesaikan (dan alasan)**: Layanan antar-jemput otomatis (Memerlukan pengembangan sistem dan operasional tambahan).
-- **Asumsi yang dipakai**: [asumsi kunci]
+- **Asumsi yang dipakai**: Berdasarkan data observasi dari owner dan staff toko
 
 ## 4. Data Kuantitatif Pendukung
 
