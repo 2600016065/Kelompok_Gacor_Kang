@@ -1,4 +1,4 @@
-# [NAMA TIM] — Digital Problem Framing Mini Project
+# Gacor Kang — Digital Problem Framing Mini Project
 
 ## Tim
 
