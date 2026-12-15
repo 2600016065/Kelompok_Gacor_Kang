@@ -16,7 +16,7 @@
 
 - **Nama Unit Usaha**: CleanWave Laundry
 - **Lokasi**: Jl. Potronanggan Kragilan RT 05, Tamanan, Kec. Banguntapan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55191
-- **Pemilik**: Clean Wave Laundry
+- **Pemilik**: Esa Saputra
 - **Jenis Usaha**: Laundry
 
 ## Driving Question
